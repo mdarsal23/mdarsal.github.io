@@ -222,531 +222,76 @@ Do I love Drama? Yes, Sir!
 34. [Hereditary](https://www.imdb.com/title/tt7784604/) (Dont raise your voice against me)
 35. [The Invisible Man](https://www.imdb.com/title/tt1051906/) (this movie wouldve been 100x terrifying if it had a different name)
 
-### Trash (acc to me) (mixed genre)
-1. [Uncut gems](https://www.imdb.com/title/tt5727208/)
-2. [Before Sunrise](https://www.imdb.com/title/tt0112471/)
-3. [How to lose a guy in 10 days](https://www.imdb.com/title/tt0251127/)
-4. [Talk to me](https://www.imdb.com/title/tt0427944/)
-5. [Lust stories (first three)](https://www.imdb.com/title/tt8439854/)
-6. [365 days](https://www.imdb.com/title/tt10886166/)
-7. [3 body problem](https://www.imdb.com/title/tt22050438/)
-8. [Luke Cage](https://www.imdb.com/title/tt3322314/)
-9. [Flash (after season 1)](https://www.imdb.com/title/tt3107288/)
-10. [The Order (series)](https://www.imdb.com/title/tt8295472/)
-11. [Spencer Confidential](https://www.imdb.com/title/tt8629748/)
-12. [She Hulk](https://www.imdb.com/title/tt10857160/)
-13. [Titans](https://www.imdb.com/title/tt1043813/)
-14. [Flash Movie](https://www.imdb.com/title/tt0439572/)
-15. [The Proposal](https://www.imdb.com/title/tt1041829/)
-16. [FastX](https://www.imdb.com/title/tt5433140/)
-17. [The Three-Body Problem](https://www.imdb.com/title/tt22050438/)
-18. [Who Killed Sara?](https://www.imdb.com/title/tt11937816/)
-19. [Titans](https://www.imdb.com/title/tt1043813/)
-
 
 ## **Series**
 
 Starting with the obvious (personal fav)
 
-1. [Daredevil](https://www.imdb.com/title/tt3322312/)
-2. [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
-3. [Sherlock](https://www.imdb.com/title/tt1475582/)
-4. [Penguin](https://www.imdb.com/title/tt13293470/)
-5. [Peaky Blinders](https://www.imdb.com/title/tt2442560/)
-6. [Game Of Thrones](https://www.imdb.com/title/tt0944947/)
-7. [House of Dragons](https://www.imdb.com/title/tt11198330/)
-8. [Black Mirror](https://www.imdb.com/title/tt2085059/)
-9. [You](https://www.imdb.com/title/tt7335184/)
-10. [How I Met Your Mother](https://www.imdb.com/title/tt0460649/)
-11. [Rick and Morty](https://www.imdb.com/title/tt2861424/)
-12. [Money Heist](https://www.imdb.com/title/tt6468322/)
-13. [Squid Game](https://www.imdb.com/title/tt10919420/)
-14. [The Queen's Gambit](https://www.imdb.com/title/tt10048342/)
-15. [Death Note](https://www.imdb.com/title/tt0877057/)
-16. [Love, Death & Robots](https://www.imdb.com/title/tt9561862/)
-17. [The Umbrella Academy](https://www.imdb.com/title/tt13137304/)
-18. [Jujutsu Kaisen](https://www.imdb.com/title/tt13106298/)
-19. [Komi Can't Communicate](https://www.imdb.com/title/tt18668876/)
-20. [One Punch Man](https://www.imdb.com/title/tt3563694/)
-21. [Friends](https://www.imdb.com/title/tt0108778/)
-22. [The Rookie](https://www.imdb.com/title/tt9083060/)
-23. [Young Justice](https://www.imdb.com/title/tt3480844/)
-24. [Moon Knight](https://www.imdb.com/title/tt7949218/)
-25. [How to Sell Drugs Online (Fast)](https://www.imdb.com/title/tt11032374/)
-26. [The Chestnut Man](https://www.imdb.com/title/tt14369948/)
-27. [The Bodyguard](https://www.imdb.com/title/tt10377994/)
-28. [Mindhunter](https://www.imdb.com/title/tt5295894/)
-29. [Invincible](https://www.imdb.com/title/tt1486216/)
-30. [Chernobyl](https://www.imdb.com/title/tt7366338/)
-31. [Peacemaker](https://www.imdb.com/title/tt13146488/)
-32. [Scissor Seven](https://www.imdb.com/title/tt12514236/)
-33. [The Boys](https://www.imdb.com/title/tt1190634/)
-34. [Tandav](https://www.imdb.com/title/tt10199648/)
-35. [The Pitt](https://www.imdb.com/title/tt31938062/)
-36. [Lanterns](https://www.imdb.com/find/?q=Lanterns%20TV%20series)
-37. [X-Men '97](https://www.imdb.com/title/tt16026746/)
-38. [Shrinking](https://www.imdb.com/title/tt15677150/)
-39. [VisionQuest](https://www.imdb.com/find/?q=VisionQuest%20TV%20series)
-40. [Widow's Bay](https://www.imdb.com/find/?q=Widow%27s%20Bay%20TV%20series)
-41. [The Night Of](https://www.imdb.com/title/tt2401256/)
-42. [Suits](https://www.imdb.com/title/tt1632701/)
-43. [Spider-Noir](https://www.imdb.com/find/?q=Spider-Noir%20TV%20series)
-44. [Stranger Things](https://www.imdb.com/title/tt4574334/)
-45. [The Haunting of the Hill House](https://www.imdb.com/title/tt6763664/)
-46. [A Knight of the Seven Kingdoms](https://www.imdb.com/find/?q=A%20Knight%20of%20the%20Seven%20Kingdoms)
-47. [Defending Jacob](https://www.imdb.com/find/?q=Defending%20Jacob%20TV%20series)
-48. [True Detective](https://www.imdb.com/title/tt2356777/)
-49. [Under the Banner of Heaven](https://www.imdb.com/title/tt1998372/)
-50. [From](https://www.imdb.com/title/tt9813792/)
-51. [Alien: Earth](https://www.imdb.com/title/tt13623632/)
-52. [Fleabag](https://www.imdb.com/title/tt5687612/)
+### Crime
+[Daredevil](https://www.imdb.com/title/tt3322312/)
+[Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
+[Sherlock](https://www.imdb.com/title/tt1475582/)
+[Penguin](https://www.imdb.com/title/tt13293470/)
+[Peaky Blinders](https://www.imdb.com/title/tt2442560/)
+[The Chestnut Man](https://www.imdb.com/title/tt14369948/)
+[The Bodyguard](https://www.imdb.com/title/tt10377994/)
+[The Night Of](https://www.imdb.com/title/tt2401256/)
+[Defending Jacob](https://www.imdb.com/find/?q=Defending%20Jacob%20TV%20series)
+[True Detective](https://www.imdb.com/title/tt2356777/)
 
-<!-- Enough with the movies, here are some of my **Advent of Code** submissions of this year **2024** --
+### Fantasy
+[Game Of Thrones](https://www.imdb.com/title/tt0944947/)
+[House of Dragons](https://www.imdb.com/title/tt11198330/)
+[Jujutsu Kaisen](https://www.imdb.com/title/tt13106298/)
+[A Knight of the Seven Kingdoms](https://www.imdb.com/find/?q=A%20Knight%20of%20the%20Seven%20Kingdoms)
 
-<details>
-    <summary> Day 1 </summary>
+### Comedy 
+[One Punch Man](https://www.imdb.com/title/tt3563694/)
+[Scissor Seven](https://www.imdb.com/title/tt12514236/)
 
-```cpp
+### Horror
+[Widow's Bay](https://www.imdb.com/find/?q=Widow%27s%20Bay%20TV%20series)
+[The Haunting of the Hill House](https://www.imdb.com/title/tt6763664/)
+[From](https://www.imdb.com/title/tt9813792/)
 
-void solve() {
-    string s;
-    cin >> s;
-    int a = (s[0] - '0') * 10 + (s[1] - '0');
-    if (a == 10) {
-        if (s[2] == '0') {
-            cout << "NO";
-            return;
-        }
-        a = 0;
-        for (int i = 2; i < s.size(); ++i) {
-            a = a * 10 + (s[i] - '0');
-        }
-        cout << "YES";
-    }
-}
+### Sci-fi
+[Black Mirror](https://www.imdb.com/title/tt2085059/)
+[Rick and Morty](https://www.imdb.com/title/tt2861424/)
+[The Umbrella Academy](https://www.imdb.com/title/tt13137304/)
+[Young Justice](https://www.imdb.com/title/tt3480844/)
+[Invincible](https://www.imdb.com/title/tt1486216/)
+[Peacemaker](https://www.imdb.com/title/tt13146488/)
+[Lanterns](https://www.imdb.com/find/?q=Lanterns%20TV%20series)
+[X-Men '97](https://www.imdb.com/title/tt16026746/)
+[VisionQuest](https://www.imdb.com/find/?q=VisionQuest%20TV%20series)
+[Spider-Noir](https://www.imdb.com/find/?q=Spider-Noir%20TV%20series)
+[The Boys](https://www.imdb.com/title/tt1190634/)
+[Alien: Earth](https://www.imdb.com/title/tt13623632/)
 
-```  
-</details>
-<details>
-<summary> Day 2 </summary>
+### Drama
+[Money Heist](https://www.imdb.com/title/tt6468322/)
+[Squid Game](https://www.imdb.com/title/tt10919420/)
+[The Queen's Gambit](https://www.imdb.com/title/tt10048342/)
+[Komi Can't Communicate](https://www.imdb.com/title/tt18668876/)
+[How to Sell Drugs Online (Fast)](https://www.imdb.com/title/tt11032374/)
+[Chernobyl](https://www.imdb.com/title/tt7366338/)
+[Tandav](https://www.imdb.com/title/tt10199648/)
+[The Pitt](https://www.imdb.com/title/tt31938062/)
+[Suits](https://www.imdb.com/title/tt1632701/)
+[Stranger Things](https://www.imdb.com/title/tt4574334/)
 
-```cpp
-void solve()
-{
-    //part2
-    vvi a;
-    string line;
-    while (getline(cin, line)) {
-        if (line.empty()) break; // Stop reading on empty line
-        vi row;
-        stringstream ss(line);
-        int num;
-        while (ss >> num) {
-            row.pb(num);
-        }
-        a.pb(row);
-    }
-    int count = 0;
-    f(i,a.size()){
-        
-        fi(k,0,a[i].size()){
-            bool unsafe = false;
-            vi v;
-            
-            f(j,a[i].size()){
-                if(j == k) continue;
-                v.pb(a[i][j]);
-            }
-            // print(v);
-            bool ascd = false, desc = false;
-            int d = abs(v[0] - v[1]);
-            if(d<1 || d>3) unsafe = true;
-            if(v[0] < v[1]) ascd = true;
-            else desc = true;
-            // cout<< d <<" "<<ascd<<" "<<desc << nl;
-            if(!unsafe){
-            fi(j,1,v.size()-1){
-                d = abs(v[j] - v[j+1]);
-                // cout << d << " ";
-                if(d<1 || d>3) unsafe = true;
-                else if(v[j] < v[j+1] && desc) unsafe = true;
-                else if(v[j] > v[j+1] && ascd) unsafe = true;
-                // if(unsafe) break;
-            }
-            }
-            // cout << unsafe << nl;
-            if(!unsafe){count++;break;}
-        }
-        // if(!unsafe)count++;
-    }
-    cout << count<< nl;
-    // ...existing code...
-}
-```
-</details>
-<details>
-<summary> Day 3 </summary>
+### Psychological Drama
+[You](https://www.imdb.com/title/tt7335184/)
+[Death Note](https://www.imdb.com/title/tt0877057/)
+[Love, Death & Robots](https://www.imdb.com/title/tt9561862/)
+[Moon Knight](https://www.imdb.com/title/tt7949218/)
+[Mindhunter](https://www.imdb.com/title/tt5295894/)
+[Fleabag](https://www.imdb.com/title/tt5687612/)
+[Under the Banner of Heaven](https://www.imdb.com/title/tt1998372/)
 
-```cpp
-void solve()
-{
-    // part1
-    // string str[6];
-    string s;
-    cin >> s;
-    // f(i,6){
-    //     cin >> s;
-    //     str[i] = s;
-    // }
-    long long ans = 0,f=0;
-    // vl ok;
-    // f(j,6){
-    f(i,s.size()){
-        if(s[i] == 'm'){
-            string a = s.substr(i, 4);
-            if(a == "mul("){
-                int j = i + 4;
-                string num1, num2;
-                while(j < s.size() && isdigit(s[j])) {
-                    num1 += s[j++];
-                }
-                if(j < s.size() && s[j] == ',') {
-                    j++;
-                    while(j < s.size() && isdigit(s[j])) {
-                        num2 += s[j++];
-                    }
-                    if(j < s.size() && s[j] == ')') {
-                        int n1 = stoi(num1);
-                        int n2 = stoi(num2);
-                        ans+= (n1 * n2);
-                    }
-                }
-            }
-        }
-    // }
-    // cout << ans << nl;
-    f+=ans; 
-    }
-    cout << ans;
-}
-```
-</details>
-<details>
-<summary> Day 4 </summary>
-
-```cpp
-void solve()
-{
-    string s, ans = "XMAS";
-    int ctr = 0;
-    vector<string> input;
-    while (1) {
-        cin >> s;
-        if (s == "$") break;
-        input.push_back(s);
-    }
-    // **Part 2**
-    //M_S | M_M | S_M | S_S 
-    //_A_ | _A_ | _A_ | _A_
-    //M_S | S_S | S_M | M_M 
-    int rows = input.size();
-    int cols = input[0].size();
-    fi(i, 1, rows - 1) {
-        fi(j, 1, cols - 1) {
-            if (input[i][j] == 'A') {
-                string a = "", b = "", c = "", d = "";
-                a += string(1, input[i + 1][j + 1]) + string(1, input[i + 1][j - 1]);
-                b += string(1, input[i - 1][j + 1]) + string(1, input[i - 1][j - 1]);
-                c += string(1, input[i + 1][j + 1]) + string(1, input[i - 1][j + 1]);
-                d += string(1, input[i + 1][j - 1]) + string(1, input[i - 1][j - 1]);
-                if (a == "MM" && b == "SS") ctr++;
-                if (b == "MM" && a == "SS") ctr++;
-                if (c == "MM" && d == "SS") ctr++;
-                if (d == "MM" && c == "SS") ctr++;
-                cout << a << " " << b << " " << c << " " << d << nl;
-            }
-        }
-    }
-    cout << ctr << nl;
-    // **Part 1**
-    f(i, input.size()) {
-        f(j, input[i].size()) {
-            if (input[i][j] == 'X') {
-                string a, b, c, d, e, f, g, h;
-                if (i < input.size() - 3) {
-                    f(k, 4) a += input[i + k][j];
-                }
-                if (j < input[i].size() - 3) {
-                    f(k, 4) b += input[i][j + k];
-                }
-                if (i < input.size() - 3 && j < input[i].size() - 3) {
-                    f(k, 4) c += input[i + k][j + k];
-                }
-                if (i >= 3) {
-                    f(k, 4) d += input[i - k][j];
-                }
-                if (i >= 3 && j < input[i].size() - 3) {
-                    f(k, 4) g += input[i - k][j + k];
-                }
-                if (j >= 3) {
-                    f(k, 4) e += input[i][j - k];
-                }
-                if (j >= 3 && i < input.size() - 3) {
-                    f(k, 4) h += input[i + k][j - k];
-                }
-                if (i >= 3 && j >= 3) {
-                    f(k, 4) f += input[i - k][j - k];
-                }
-                if (a == ans) ctr++;
-                if (b == ans) ctr++;
-                if (c == ans) ctr++;
-                if (d == ans) ctr++;
-                if (e == ans) ctr++;
-                if (f == ans) ctr++;
-                if (g == ans) ctr++;
-                if (h == ans) ctr++;
-            }
-        }
-    }
-    cout << ctr << nl;
-}
-
-```
-</details>
-<details>
-<summary> Day 5 </summary>
-
-```{cpp}
-void solve()
-{
-    //Part 1 && part 2
-    int n, m, incorrect = 0, sum=0;
-    vi a;
-    cout << "entering loop" << nl;
-    unordered_map <int,vi> mp;
-    string line;
-    while (getline(cin, line)) {
-        if (line.empty()) break;
-        size_t pos = line.find('|');
-        if (pos != string::npos) {
-            try {
-                int m = stoi(line.substr(0, pos));
-                int n = stoi(line.substr(pos + 1));
-                a.pb(n);
-                mp[n].pb(m);
-            } catch (const invalid_argument& e) {
-                cerr << "Invalid input: " << line << nl;
-            } catch (const out_of_range& e) {
-                cerr << "Out of range input: " << line << nl;
-            }
-        } else {
-            cerr << "Invalid format: " << line << nl;
-            break;
-        }
-    }
-    cout << nl;
-    // print_with_map(a,mp);
-    vvi ab;
-    // string line;
-    while (getline(cin, line)) {
-        if (line.empty()) break; // Stop reading on empty line
-        stringstream ss(line);
-        string number;
-        vi list;
-        while (getline(ss, number, ',')) {
-            try {
-                list.pb(stoi(number));
-            } catch (const invalid_argument& e) {
-                cerr << "Second loop " << number << nl;
-            } catch (const out_of_range& e) {
-                cerr << "Out of range input: " << number << nl;
-            }
-        }
-        // Print the list
-        ab.pb(list);
-    }
-    cout << "out of loop"<< nl;
-    // f(i,ab.size()){
-    //     f(j,ab[i].size()){
-    //         cout << ab[i][j] << " ";
-    //     }
-    //     cout << nl;
-    // }
-    t(it,a){
-        sort(all(mp[it]));
-    }
-    bool mark = false;
-    // print_with_map(a,mp);
-    f(i,ab.size()){
-        mark = false;
-        f(j,ab[i].size()){
-            incorrect = 0;
-            fi(k,j+1,ab[i].size()){
-                if(binary_search(all(mp[ab[i][j]]),ab[i][k])){
-                    swap(ab[i][j],ab[i][k]);
-                    mark = true;
-                    // cout << "here"<<nl;
-                    incorrect=1;
-                    // j = ab[i].size();
-                    // break;
-                }
-            }
-        }
-        // cout << incorrect << nl;
-        if(mark) {
-            sum+= ab[i][ab[i].size()/2];
-            // cout << ab[i][ab[i].size()/2] << nl;
-        }
-        if(incorrect==0){
-            // sum+= ab[i][ab[i].size()/2];  // part1
-            // cout << ab[i][ab[i].size()/2] << nl;
-        }
-    }
-    cout << sum << nl;
-
-}
-```
-</details>
-<details>
-<summary> Day 6 </summary>
-
-```cpp
-#include <iostream>
-#include <vector>
-#include <conio.h> // For _kbhit() and _getch()
-#include <windows.h> // For Sleep()
-#include <string>
-using namespace std;
-
-const int mapwidth = 130; // Example width
-const int mapheight = 130; // Example height
-int map[mapheight][mapwidth]; // Example map
-int headX, headY;
-enum Direction { UP, DOWN, LEFT, RIGHT };
-Direction currentDirection = UP;
-int c = 0;
-void clearScreen() {
-    // Clear the screen (platform-specific)
-    system("CLS");
-}
-
-void printMap() {
-    // Print the map (example implementation)
-    for (int y = 0; y < mapheight; ++y) {
-        for (int x = 0; x < mapwidth; ++x) {
-            if (map[y][x] == -4) {
-                cout << "#"; // Obstacle
-            }
-            else if(map[y][x] == 1){
-                cout << "o"; // Snake body
-            }
-            else {
-                cout << "."; // Empty space
-            }
-        }
-        cout << endl;
-    }
-}
-
-void moveCursorToTopLeft() {
-    // Move the cursor to the top-left corner (platform-specific)
-    COORD coord = {0, 0};
-    SetConsoleCursorPosition(GetStdHandle(STD_OUTPUT_HANDLE), coord);
-}
-
-void changeDirection(Direction newDirection) {
-    currentDirection = newDirection;
-}
-
-void moveSnake() {
-    // Move the snake in the current direction
-    int nextX = headX;
-    int nextY = headY;
-    switch (currentDirection) {
-        case UP: nextY--; break;
-        case DOWN: nextY++; break;
-        case LEFT: nextX--; break;
-        case RIGHT: nextX++; break;
-    }
-
-    // Check for obstacles or map boundaries
-    if (map[nextY][nextX] == -4) {
-        // Turn 90 degrees clockwise
-        switch (currentDirection) {
-            case UP: changeDirection(RIGHT); break;
-            case DOWN: changeDirection(LEFT); break;
-            case LEFT: changeDirection(UP); break;
-            case RIGHT: changeDirection(DOWN); break;
-        }
-        return; // Skip moving the snake this turn
-    }
-
-    // Update the head position
-    headX = nextX;
-    headY = nextY;
-    if(map[headY][headX] == 0){
-        c++;
-    }
-    // Update the map with the new head position
-    map[headY][headX] = 1;
-}
-
-int main() {
-    // Initialize the map with obstacles
-    for (int y = 0; y < mapheight; ++y) {
-        for (int x = 0; x < mapwidth; ++x) {
-            map[y][x] = 0;
-        }
-    }
-    cout << "starting the game" << endl;
-    string line;
-    vector <string> s;
-    while(getline(cin, line)){
-        if(line.empty()) break;
-        s.push_back(line);
-    }
-
-    for(int i = 0; i < mapheight; i++){
-        for(int j = 0; j < mapwidth; j++){
-            if(s[i][j] == '#') map[i][j] = -4;
-            if(s[i][j] == '^'){
-                headX = j;
-                headY = i;
-            }
-            else {
-                // map[i][j] = 0;
-            }
-        }
-    }
-    map[headY][headX] = 1;
-    // map[5][5] = -4; // Example obstacle
-
-    while (true) {
-        // Move the snake
-        moveSnake();
-
-        // Clear the screen
-        // clearScreen();
-
-        // Print the map
-        // printMap();
-
-        // Check if the snake has reached the end of the map
-        if (headX < 0 || headX >= mapwidth || headY < 0 || headY >= mapheight) {
-            cout << "Game Over!" << endl;
-            cout << "Your score: " << c << endl;
-            break;
-        }
-
-        // Wait 0.5 seconds
-        // Sleep(500);
-
-        // Move the cursor to the top-left corner
-        // moveCursorToTopLeft();
-    }
-
-    return 0;
-}
-```
-</details>>
+### Sitcom
+[How I Met Your Mother](https://www.imdb.com/title/tt0460649/)
+[Friends](https://www.imdb.com/title/tt0108778/)
+[The Rookie](https://www.imdb.com/title/tt9083060/)
+[Shrinking](https://www.imdb.com/title/tt15677150/)
 
