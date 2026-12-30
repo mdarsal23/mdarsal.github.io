@@ -27,15 +27,15 @@ Disclaimer: You'll get the context in brackets after you've finished watching th
 11. [The Fall Guy](https://www.imdb.com/title/tt0081859/) (This felt like an experimental film which turned out good)
 12. [Palm Springs](https://www.imdb.com/title/tt9484998/) (Always in for some existential Drama)
 13. [Plus One](https://www.imdb.com/title/tt7645122/) (Felt personal)
-14. [Set it up](https://www.imdb.com/title/ttXXXXX/) ("You like because, and you love despite.")
+14. [Set it up](https://www.imdb.com/title/tt5304992/) ("You like because, and you love despite.")
 15. [Hit Man](https://www.imdb.com/title/tt20215968/)
 16. [Jerry Maguire](https://www.imdb.com/title/tt0119396/) (You had me at hello)
-17. [Liberal Arts](https://www.imdb.com/title/ttXXXXX/) (Do you like coffee? Do you also like coffee? You two should go out together tomorrow)
+17. [Liberal Arts](https://www.imdb.com/title/tt1578275/) (Do you like coffee? Do you also like coffee? You two should go out together tomorrow)
 18. [Silver Lining Playbook](https://www.imdb.com/title/tt1045658/) 
 19. [What's Your Number](https://www.imdb.com/title/tt0457297/) (not the "number" you're thinking)
-20. Midnight in Paris
-21. 27 dresses
-22. Cha Cha Real Smooth
+20. [Midnight in Paris](https://www.imdb.com/title/tt1605783/)
+21. [27 Dresses](https://www.imdb.com/title/tt0988595/)
+22. [Cha Cha Real Smooth](https://www.imdb.com/title/tt14376344/)
 
 Don't take me for a hopeless romantic (that doesn't mean I'm not, just don't take it ;)
 
@@ -54,21 +54,21 @@ Don't take me for a hopeless romantic (that doesn't mean I'm not, just don't tak
 12. [Whiplash](https://www.imdb.com/title/tt2582802/) (The desperation you need to be great at something)
 13. [Kapoor and Sons](https://www.imdb.com/title/tt4900716/) (Everything about this movie is good)
 14. [Mulholland Drive](https://www.imdb.com/title/tt0166924/) (mindfug)
-15. DUNE (both parts)(SILENCE!)
-16. Marty Supreme
-17. Michael
-18. Green Book
-19. Casino Royale
-20. F1: The movie
-21. Laapata Ladies
-22. Memories of murder
-23. Passengers
-24. Project hail mary
+15. [DUNE (both parts)](https://www.imdb.com/find/?q=Dune%20both%20parts) (SILENCE!)
+16. [Marty Supreme](https://www.imdb.com/find/?q=Marty%20Supreme)
+17. [Michael](https://www.imdb.com/find/?q=Michael%20film)
+18. [Green Book](https://www.imdb.com/title/tt6966692/)
+19. [Casino Royale](https://www.imdb.com/title/tt0381061/)
+20. [F1: The Movie](https://www.imdb.com/find/?q=F1%20The%20Movie)
+21. [Laapataa Ladies](https://www.imdb.com/title/tt21626284/)
+22. [Memories of Murder](https://www.imdb.com/title/tt0353969/)
+23. [Passengers](https://www.imdb.com/title/tt1355644/)
+24. [Project Hail Mary](https://www.imdb.com/find/?q=Project%20Hail%20Mary)
 25. 
 
 ### Psychological Drama (genre so fav had to make a different coloumn)
 1. [American Psycho](https://www.imdb.com/title/tt0117571/) (I simply am not there)
-2. [Demolition](https://www.imdb.com/title/ttXXXXXXX/) (Some Disassemly is Required)
+2. [Demolition](https://www.imdb.com/title/tt1172049/) (Some Disassemly is Required)
 3. [Nocturnal Animals](https://www.imdb.com/title/tt1124035/) (When you love someone you have to be careful with it, you might never get it again)
 4. [Fight Club](https://www.imdb.com/title/tt0137523/)
 5. [Midsommar](https://www.imdb.com/title/tt8772262/)
@@ -87,20 +87,20 @@ Don't take me for a hopeless romantic (that doesn't mean I'm not, just don't tak
 18. [A Beautiful Mind](https://www.imdb.com/title/tt0268978/)
 19. [Nightcrawler](https://www.imdb.com/title/tt2872718/)
 20. [The Imitation Game](https://www.imdb.com/title/tt2084970/)
-21. [Fairplay](https://www.imdb.com/title/ttXXXXXXX/)
-22. [The Substance](https://www.imdb.com/title/ttXXXXXXX/)
+21. [Fairplay](https://www.imdb.com/title/tt16304446/)
+22. [The Substance](https://www.imdb.com/title/tt17526714/)
 23. [Relic](https://www.imdb.com/title/tt9072352/)
 24. [The Watchmen](https://www.imdb.com/title/tt0409459/)
-25. Enemy
-26. Incendies
-27. Prisoners
-28. 12 Monkeys
-29. Stronger
-30. Split
-31. Iratta
-32. DevD
-33. The Companion
-34. The Prestige
+25. [Enemy](https://www.imdb.com/title/tt2316411/)
+26. [Incendies](https://www.imdb.com/title/tt1255953/)
+27. [Prisoners](https://www.imdb.com/title/tt1392214/)
+28. [12 Monkeys](https://www.imdb.com/title/tt0114746/)
+29. [Stronger](https://www.imdb.com/title/tt3881784/)
+30. [Split](https://www.imdb.com/title/tt4972582/)
+31. [Iratta](https://www.imdb.com/title/tt21677352/)
+32. [DevD](https://www.imdb.com/title/tt1328634/)
+33. [Companion](https://www.imdb.com/find/?q=The%20Companion%20film)
+34. [The Prestige](https://www.imdb.com/title/tt0482571/)
 35. 
 
 Do I love Drama? Yes, Sir!
@@ -109,7 +109,7 @@ Do I love Drama? Yes, Sir!
 1. [Nice Guys](https://www.imdb.com/title/tt1126618/)
 2. [Superbad](https://www.imdb.com/title/tt0829482/)
 3. [American Pie](https://www.imdb.com/title/tt0163651/)
-4. [Ricky Stanicky](https://www.imdb.com/title/ttXXXXXXX/)
+4. [Ricky Stanicky](https://www.imdb.com/title/tt1660648/)
 5. [Change-up](https://www.imdb.com/title/tt1133949/)
 6. [Bullet Train](https://www.imdb.com/title/tt12512510/)
 7. [Army of Thieves](https://www.imdb.com/title/tt1185616/)
@@ -121,16 +121,16 @@ Do I love Drama? Yes, Sir!
 13. [Why Him?](https://www.imdb.com/title/tt4877122/)
 14. [Van Wilder: Party Liaison](https://www.imdb.com/title/tt0294472/)
 15. [Hitman's Bodyguard](https://www.imdb.com/title/tt1733785/)
-16. Horrible Bosses
-17. Wedding Crashers
-18. Hangover
+16. [Horrible Bosses](https://www.imdb.com/title/tt1499658/)
+17. [Wedding Crashers](https://www.imdb.com/title/tt0396269/)
+18. [The Hangover](https://www.imdb.com/title/tt1119646/)
 
 ### Crime Thrillers/Mystery (probably my fav genre)
 1. [The Batman](https://www.imdb.com/title/tt1877830/) (I am VENGENCE)
 2. [Se7en](https://www.imdb.com/title/tt0114369/) (I love it when a movie forces me to read about it)
 3. [The Invisible Guest](https://www.imdb.com/title/tt4857264/) (Great story)
-5. [Heat](https://www.imdb.com/title/tt0113277/) (Al Pacino and Robert de Niro should be enough)
-4. Gone Girl 
+4. [Heat](https://www.imdb.com/title/tt0113277/) (Al Pacino and Robert de Niro should be enough)
+5. [Gone Girl](https://www.imdb.com/title/tt2267998/)
 6. [Girl with the Dragon Tattoo](https://www.imdb.com/title/tt1568346/) (Again great story)
 7. [Zodiac](https://www.imdb.com/title/tt0443706/) (Yes I'm a David Fincher fan)
 8. [John Wick (all four)](https://www.imdb.com/title/tt2911666/) (Something as trivial as a pencil can be a lethal weaponn)
@@ -138,31 +138,31 @@ Do I love Drama? Yes, Sir!
 10. [The Invisible Man](https://www.imdb.com/title/tt1051906/) (its terrifying)
 11. [Mission Impossible (all parts)](https://www.imdb.com/title/tt0117060/) (its a 2hr long syringe of adrenaline)
 12. [The Courier](https://www.imdb.com/title/tt8368512/) (Benedict Cumberbatch)
-13. Wake up dead man
-14. Primal Fear
-15. 12 angry men
-16. [Extinction](https://www.imdb.com/title/ttXXXXXXX/) (cinemat and acting might be poor but the climax covers for it)
+13. [Wake Up Dead Man](https://www.imdb.com/find/?q=Wake%20Up%20Dead%20Man)
+14. [Primal Fear](https://www.imdb.com/title/tt0117381/)
+15. [12 Angry Men](https://www.imdb.com/title/tt0050083/)
+16. [Extinction](https://www.imdb.com/title/tt3201640/) (cinemat and acting might be poor but the climax covers for it)
 17. [The Old Guard](https://www.imdb.com/title/tt7556122/)
 18. [Uncharted](https://www.imdb.com/title/tt1464335/)
 19. [Now You See Me](https://www.imdb.com/title/tt1670345/)
-5. [Escape Room](https://www.imdb.com/title/tt2532636/)
-6. [Red](https://www.imdb.com/title/tt2016940/)
-7. [Ready Player One](https://www.imdb.com/title/tt1677720/)
-8. [Predestination](https://www.imdb.com/title/tt1921064/)
-9. [Mirage](https://www.imdb.com/title/tt3205376/) (predictable but watchable too)
-10. The invisible guest
-11. The Usual Suspect
-12. The Matrix
-13. Oblivion
+20. [Escape Room](https://www.imdb.com/title/tt2532636/)
+21. [Red](https://www.imdb.com/title/tt2016940/)
+22. [Ready Player One](https://www.imdb.com/title/tt1677720/)
+23. [Predestination](https://www.imdb.com/title/tt1921064/)
+24. [Mirage](https://www.imdb.com/title/tt3205376/)
+25. [The Invisible Guest](https://www.imdb.com/title/tt4857264/)
+26. [The Usual Suspects](https://www.imdb.com/title/tt0114814/)
+27. [The Matrix](https://www.imdb.com/title/tt0133093/)
+28. [Oblivion](https://www.imdb.com/title/tt1483013/)
 
 ### Animated
 1. [Spiderman: Across the Spiderverse](https://www.imdb.com/title/tt9362722/)
 2. [How to Train Your Dragon](https://www.imdb.com/title/tt0892769/)
 3. [Despicable Me](https://www.imdb.com/title/tt1323594/)
 4. [The Incredibles](https://www.imdb.com/title/tt0317705/)
-5. The Batman: Long Halloween
-6. Big Hero Six
-7. Kung Fu Panda
+5. [The Batman: The Long Halloween](https://www.imdb.com/find/?q=Batman%20The%20Long%20Halloween)
+6. [Big Hero 6](https://www.imdb.com/title/tt2245084/)
+7. [Kung Fu Panda](https://www.imdb.com/title/tt0441773/)
 8. 
 
 ### Time travel films
@@ -178,9 +178,9 @@ Do I love Drama? Yes, Sir!
 10. [Xmen: Days of Future Past](https://www.imdb.com/title/tt1877832/) (My fav Xmen movie)
 11. [Doctor Strange](https://www.imdb.com/title/tt1211837/) (hehe)
 12. [Midnight in Paris](https://www.imdb.com/title/tt1605783/) (never thought I'd see a time travel romantic film and love it)
-13. Palm Springs
-14. Back to the Future I
-15. Looper
+13. [Palm Springs](https://www.imdb.com/title/tt9484998/)
+14. [Back to the Future](https://www.imdb.com/title/tt0088763/)
+15. [Looper](https://www.imdb.com/title/tt1276104/)
 
 ### Mystery/Thirller
 
@@ -202,25 +202,25 @@ Do I love Drama? Yes, Sir!
 14. [Heretic](https://www.imdb.com/title/tt10722866/) (iterations)
 15. [Ready or Not](https://www.imdb.com/title/tt8778860/) (in-laws)
 16. [Midsommar](https://www.imdb.com/title/tt8772262/) (Ari Aster should see to a psychiatrist)
-17. [It's What Inside](https://www.imdb.com/title/ttXXXXXXX/) (You never actually know any person entirely)
+17. [It's What's Inside](https://www.imdb.com/title/tt14509110/) (You never actually know any person entirely)
 18. [Incantation](https://www.imdb.com/title/tt18968540/) (Consequences are inevitable)
-19. [Tarot](https://www.imdb.com/title/ttXXXXXXX/)
-20. [Oddity](https://www.imdb.com/title/ttXXXXXXX/)
-21. Resident Evil
-22. Hokum
-23. Obsessions
-24. Backrooms
-25. Possession
-26. Relic
-27. The Conjuring
-28. 28 days later
-29. The substance
-30. Dies Irae
-31. Sinners
-32. Sixth Sense
-33. Get Out
-34. Hereditary
-35. The invisible man
+19. [Tarot](https://www.imdb.com/title/tt14088510/)
+20. [Oddity](https://www.imdb.com/title/tt26470109/)
+21. [Resident Evil](https://www.imdb.com/find/?q=Resident%20Evil%20film)
+22. [Hokum](https://www.imdb.com/find/?q=Hokum%20film)
+23. [Obsessions](https://www.imdb.com/find/?q=Obsessions%20film)
+24. [Backrooms](https://www.imdb.com/find/?q=Backrooms%20film)
+25. [Possession](https://www.imdb.com/title/tt0082933/)
+26. [Relic](https://www.imdb.com/title/tt9072352/)
+27. [The Conjuring](https://www.imdb.com/title/tt1457767/)
+28. [28 Days Later](https://www.imdb.com/title/tt0289043/)
+29. [The Substance](https://www.imdb.com/title/tt17526714/)
+30. [Dies Irae](https://www.imdb.com/find/?q=Dies%20Irae%20film)
+31. [Sinners](https://www.imdb.com/title/tt31193180/)
+32. [The Sixth Sense](https://www.imdb.com/title/tt0167404/)
+33. [Get Out](https://www.imdb.com/title/tt5052448/)
+34. [Hereditary](https://www.imdb.com/title/tt7784604/)
+35. [The Invisible Man](https://www.imdb.com/title/tt1051906/)
 
 ### Trash (acc to me) (mixed genre)
 1. [Uncut gems](https://www.imdb.com/title/tt5727208/)
@@ -239,9 +239,9 @@ Do I love Drama? Yes, Sir!
 14. [Flash Movie](https://www.imdb.com/title/tt0439572/)
 15. [The Proposal](https://www.imdb.com/title/tt1041829/)
 16. [FastX](https://www.imdb.com/title/tt5433140/)
-17. The three body problem
-18. Who killed Sarah
-19. The Titans
+17. [The Three-Body Problem](https://www.imdb.com/title/tt22050438/)
+18. [Who Killed Sara?](https://www.imdb.com/title/tt11937816/)
+19. [Titans](https://www.imdb.com/title/tt1043813/)
 
 
 ## **Series**
@@ -249,6 +249,7 @@ Do I love Drama? Yes, Sir!
 Starting with the obvious (personal fav)
 
 1. [Daredevil](https://www.imdb.com/title/tt3322312/)
+   [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
 2. [Sherlock](https://www.imdb.com/title/tt1475582/)
 3. [Penguin](https://www.imdb.com/title/tt13293470/)
 4. [Peaky Blinders](https://www.imdb.com/title/tt2442560/)
