@@ -249,60 +249,57 @@ Do I love Drama? Yes, Sir!
 Starting with the obvious (personal fav)
 
 1. [Daredevil](https://www.imdb.com/title/tt3322312/)
-   [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
-2. [Sherlock](https://www.imdb.com/title/tt1475582/)
-3. [Penguin](https://www.imdb.com/title/tt13293470/)
-4. [Peaky Blinders](https://www.imdb.com/title/tt2442560/)
-5. [Game Of Thrones](https://www.imdb.com/title/tt0944947/)
-6. [House of Dragons](https://www.imdb.com/title/tt11198330/)
-7. [Black Mirror](https://www.imdb.com/title/tt2085059/)
-8. [You](https://www.imdb.com/title/tt7335184/)
-9. [How I Met Your Mother](https://www.imdb.com/title/tt0460649/)
-10. [Rick and Morty](https://www.imdb.com/title/tt2861424/)
-11. [Money Heist](https://www.imdb.com/title/tt6468322/)
-12. [Squid Game](https://www.imdb.com/title/tt10919420/)
-13. [The Queen's Gambit](https://www.imdb.com/title/tt10048342/)
-14. [Death Note](https://www.imdb.com/title/tt0877057/)
-15. [Love, Death & Robots](https://www.imdb.com/title/tt9561862/)
-16. [The Umbrella Academy](https://www.imdb.com/title/tt13137304/)
-17. [Jujutsu Kaisen](https://www.imdb.com/title/tt13106298/)
-18. [Komi Can't Communicate](https://www.imdb.com/title/tt18668876/)
-19. [One Punch Man](https://www.imdb.com/title/tt3563694/)
-20. [Friends](https://www.imdb.com/title/tt0108778/)
-21. [The Rookie](https://www.imdb.com/title/tt9083060/)
-22. [Young Justice](https://www.imdb.com/title/tt3480844/)
-23. [Moon Knight](https://www.imdb.com/title/tt7949218/)
-24. [How to Sell Drugs Online (Fast)](https://www.imdb.com/title/tt11032374/)
-25. [The Chestnut Man](https://www.imdb.com/title/tt14369948/)
-26. [The Bodyguard](https://www.imdb.com/title/tt10377994/)
-27. [Mindhunter](https://www.imdb.com/title/tt5295894/)
-28. [Invincible](https://www.imdb.com/title/tt1486216/)
-29. [Chernobyl](https://www.imdb.com/title/tt7366338/)
-30. [Peacemaker](https://www.imdb.com/title/tt13146488/)
-31. [Scissor Seven](https://www.imdb.com/title/tt12514236/)
-32. [The Boys](https://www.imdb.com/title/tt1190634/)
-33. [Tandav](https://www.imdb.com/title/tt10199648/)
-34. The Pitt
-35. Lanterns
-36. X-Men'97
-37. Shrinking
-38. VisionQuest
-39. Widow's Bay
-40. The night of
-41. Suits
-42. Spider-Noir
-43. Stranger Things
-44. The Haunting of the Hill House
-45. A knight of seven kingdoms
-46. Defending Jacob
-47. True Detective
-48. Under the banner of heaven
-49. Black Mirror
-50. The Rookie
-51. From
-52. Alien: Earth
-53. Peacemaker
-54. Fleabag
+2. [Daredevil: Born Again](https://www.imdb.com/title/tt18923754/)
+3. [Sherlock](https://www.imdb.com/title/tt1475582/)
+4. [Penguin](https://www.imdb.com/title/tt13293470/)
+5. [Peaky Blinders](https://www.imdb.com/title/tt2442560/)
+6. [Game Of Thrones](https://www.imdb.com/title/tt0944947/)
+7. [House of Dragons](https://www.imdb.com/title/tt11198330/)
+8. [Black Mirror](https://www.imdb.com/title/tt2085059/)
+9. [You](https://www.imdb.com/title/tt7335184/)
+10. [How I Met Your Mother](https://www.imdb.com/title/tt0460649/)
+11. [Rick and Morty](https://www.imdb.com/title/tt2861424/)
+12. [Money Heist](https://www.imdb.com/title/tt6468322/)
+13. [Squid Game](https://www.imdb.com/title/tt10919420/)
+14. [The Queen's Gambit](https://www.imdb.com/title/tt10048342/)
+15. [Death Note](https://www.imdb.com/title/tt0877057/)
+16. [Love, Death & Robots](https://www.imdb.com/title/tt9561862/)
+17. [The Umbrella Academy](https://www.imdb.com/title/tt13137304/)
+18. [Jujutsu Kaisen](https://www.imdb.com/title/tt13106298/)
+19. [Komi Can't Communicate](https://www.imdb.com/title/tt18668876/)
+20. [One Punch Man](https://www.imdb.com/title/tt3563694/)
+21. [Friends](https://www.imdb.com/title/tt0108778/)
+22. [The Rookie](https://www.imdb.com/title/tt9083060/)
+23. [Young Justice](https://www.imdb.com/title/tt3480844/)
+24. [Moon Knight](https://www.imdb.com/title/tt7949218/)
+25. [How to Sell Drugs Online (Fast)](https://www.imdb.com/title/tt11032374/)
+26. [The Chestnut Man](https://www.imdb.com/title/tt14369948/)
+27. [The Bodyguard](https://www.imdb.com/title/tt10377994/)
+28. [Mindhunter](https://www.imdb.com/title/tt5295894/)
+29. [Invincible](https://www.imdb.com/title/tt1486216/)
+30. [Chernobyl](https://www.imdb.com/title/tt7366338/)
+31. [Peacemaker](https://www.imdb.com/title/tt13146488/)
+32. [Scissor Seven](https://www.imdb.com/title/tt12514236/)
+33. [The Boys](https://www.imdb.com/title/tt1190634/)
+34. [Tandav](https://www.imdb.com/title/tt10199648/)
+35. [The Pitt](https://www.imdb.com/title/tt31938062/)
+36. [Lanterns](https://www.imdb.com/find/?q=Lanterns%20TV%20series)
+37. [X-Men '97](https://www.imdb.com/title/tt16026746/)
+38. [Shrinking](https://www.imdb.com/title/tt15677150/)
+39. [VisionQuest](https://www.imdb.com/find/?q=VisionQuest%20TV%20series)
+40. [Widow's Bay](https://www.imdb.com/find/?q=Widow%27s%20Bay%20TV%20series)
+41. [The Night Of](https://www.imdb.com/title/tt2401256/)
+42. [Suits](https://www.imdb.com/title/tt1632701/)
+43. [Spider-Noir](https://www.imdb.com/find/?q=Spider-Noir%20TV%20series)
+44. [Stranger Things](https://www.imdb.com/title/tt4574334/)
+45. [The Haunting of the Hill House](https://www.imdb.com/title/tt6763664/)
+46. [A Knight of the Seven Kingdoms](https://www.imdb.com/find/?q=A%20Knight%20of%20the%20Seven%20Kingdoms)
+47. [Defending Jacob](https://www.imdb.com/find/?q=Defending%20Jacob%20TV%20series)
+48. [True Detective](https://www.imdb.com/title/tt2356777/)
+49. [Under the Banner of Heaven](https://www.imdb.com/title/tt1998372/)
+50. [From](https://www.imdb.com/title/tt9813792/)
+51. [Alien: Earth](https://www.imdb.com/title/tt13623632/)
+52. [Fleabag](https://www.imdb.com/title/tt5687612/)
 
 <!-- Enough with the movies, here are some of my **Advent of Code** submissions of this year **2024** --
 
